@@ -10,7 +10,7 @@
 ## Entregables
 
 - **Documento de entrega (PDF único):** [Taller2_Gobernanza_CISO_Assistant_Blanchar_Elkin.pdf](Taller2_Gobernanza_CISO_Assistant_Blanchar_Elkin.pdf)
-- **Video en YouTube:** [Taller 2 Gobernanza CISO Assistant - Blanchar Elkin](https://www.youtube.com/watch?v=CODIGO_DEL_VIDEO)
+- **Video en YouTube:** [Taller 2 Gobernanza CISO Assistant - Blanchar Elkin](https://youtu.be/8mMAIVK7XHA)
 
 ## Resumen de resultados
 
@@ -25,4 +25,4 @@
 
 ## Conclusión principal
 
-El riesgo de Café Andino es, ante todo, de gobierno: faltaban política, comité y responsables. El SGSI se construyó como una sola cadena, de las cuestiones del contexto a los riesgos, los controles y la auditoría. El punto de partida es bajo pero medible (1 de 33 requisitos conforme) y tiene un plan con responsables y fechas para certificarse en 18 meses. CISO Assistant dio orden y trazabilidad, pero las decisiones siguen siendo de la dirección.
+El riesgo de Café Andino es, ante todo, de gobierno: faltaban política, comité y responsables. El SGSI se construyó como una sola cadena, de las cuestiones del contexto a los riesgos, los controles y la auditoría. El punto de partida es bajo pero medible (1 de 30 requisitos aplicables conforme) y tiene un plan con responsables y fechas para certificarse en 18 meses. CISO Assistant dio orden y trazabilidad, pero las decisiones siguen siendo de la dirección.
